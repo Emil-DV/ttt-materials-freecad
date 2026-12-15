@@ -5,3 +5,7 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 The density values are Too Tall Toby's (https://tootalltoby.com/materials/), used so FreeCAD users can match
 his practice-model answers. This project is not affiliated with Too Tall Toby.
+
+Not covered by CC0: the section hatch patterns shown in hatch_preview.png are FreeCAD's own pattern cards,
+(c) the FreeCAD project (pattern cards by David Carter). The material cards only refer to them by ID; they are not
+copied into this repository.

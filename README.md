@@ -18,6 +18,12 @@ https://tootalltoby.com/materials/ (checked 2026-12-14).
 Why: stock FreeCAD's materials are close but not the same (FreeCAD's ABS is 1060 kg/m³, TTT uses 1020; steel 7900 vs
 7800; generic wood 700 vs 570), and TTT checks your model by mass.
 
+![The section hatch each card uses, on a cut through a U-shaped part](hatch_preview.png)
+
+The section hatches are FreeCAD's own pattern cards, © the FreeCAD project (pattern cards by David Carter). The cards
+here only refer to them, so they come from your FreeCAD install; the picture above shows them as FreeCAD draws them.
+Thanks, FreeCAD!
+
 ## Install
 
 1. Find FreeCAD's **user material folder**: Edit > Preferences > Material. It is where your own materials are saved
