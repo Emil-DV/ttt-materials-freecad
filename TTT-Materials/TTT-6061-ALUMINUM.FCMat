@@ -1,0 +1,18 @@
+---
+# Too Tall Toby practice-model material for FreeCAD: 6061 ALUMINUM at 2700 kg/m^3
+# Source: https://tootalltoby.com/materials/ (values checked 2026-12-14). Used on TTT sheets: 2026 and later.
+# Only the density is set: that is all the mass answer needs. Part of the TTT-Materials pack (see README.md).
+General:
+  UUID: "ce0274b5-fc8d-57a1-a820-36c8e9342b3c"
+  Author: "Claudette on CAD"
+  License: "CC0-1.0"
+  Name: "TTT-6061-ALUMINUM"
+  Description: "6061 ALUMINUM as Too Tall Toby defines it for his practice models: density 2700 kg/m^3. Sheets: 2026 and later."
+  SourceURL: "https://tootalltoby.com/materials/"
+Models:
+  Father:
+    UUID: '9cdda8b6-b606-4778-8f13-3934d8668e67'
+    Father: "Metal"
+  Density:
+    UUID: '454661e5-265b-4320-8e6f-fcf6223ac3af'
+    Density: "2700 kg/m^3"
