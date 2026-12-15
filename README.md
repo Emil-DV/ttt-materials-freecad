@@ -13,6 +13,8 @@ https://tootalltoby.com/materials/ (checked 2026-12-14).
 | TTT-AMERICAN-CHERRY | AMERICAN CHERRY | 570 kg/m³ | 2026 and later | reddish brown, wood hatch |
 | TTT-RED-OAK | RED OAK | 570 kg/m³ | before 2026 (same density as American Cherry) | light tan, wood hatch |
 
+![The six cards on TTT's 25-08-09 Small Hollow Box in FreeCAD's 3D view](preview.png)
+
 Why: stock FreeCAD's materials are close but not the same (FreeCAD's ABS is 1060 kg/m³, TTT uses 1020; steel 7900 vs
 7800; generic wood 700 vs 570), and TTT checks your model by mass.
 
