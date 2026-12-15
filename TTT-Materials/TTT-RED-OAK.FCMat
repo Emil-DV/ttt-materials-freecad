@@ -1,7 +1,8 @@
 ---
 # Too Tall Toby practice-model material for FreeCAD: RED OAK at 570 kg/m^3
 # Source: https://tootalltoby.com/materials/ (values checked 2026-12-14). Used on TTT sheets: before 2026 (same density as American Cherry).
-# Only the density is set: that is all the mass answer needs. Part of the TTT-Materials pack (see README.md).
+# Density (all the mass answer needs) + a colour for the 3D view + FreeCAD's own "wood" section hatch (inherited
+# from FreeCAD's pattern card, not copied). Part of the TTT-Materials pack (see README.md).
 General:
   UUID: "89c92048-e7d3-5ec4-a716-2e2d46fdf396"
   Author: "Claudette on CAD"
@@ -9,6 +10,9 @@ General:
   Name: "TTT-RED-OAK"
   Description: "RED OAK as Too Tall Toby defines it for his practice models: density 570 kg/m^3. Sheets: before 2026 (same density as American Cherry)."
   SourceURL: "https://tootalltoby.com/materials/"
+Inherits:
+  wood:
+    UUID: "c693952c-5f5a-4f8f-9e6f-714464219a8b"
 Models:
   Father:
     UUID: '9cdda8b6-b606-4778-8f13-3934d8668e67'
@@ -16,3 +20,12 @@ Models:
   Density:
     UUID: '454661e5-265b-4320-8e6f-fcf6223ac3af'
     Density: "570 kg/m^3"
+AppearanceModels:
+  BasicRendering:
+    UUID: 'f006c7e4-35b7-43d5-bbf9-c5d572309e6e'
+    AmbientColor: "(0.27, 0.19, 0.13, 1.0)"
+    DiffuseColor: "(0.76, 0.55, 0.38, 1.0)"
+    EmissiveColor: "(0.00, 0.00, 0.00, 1.0)"
+    Shininess: "0.15"
+    SpecularColor: "(0.10, 0.10, 0.10, 1.0)"
+    Transparency: "0.0"

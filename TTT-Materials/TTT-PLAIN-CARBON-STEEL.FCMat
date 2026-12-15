@@ -1,7 +1,8 @@
 ---
 # Too Tall Toby practice-model material for FreeCAD: PLAIN CARBON STEEL at 7800 kg/m^3
 # Source: https://tootalltoby.com/materials/ (values checked 2026-12-14). Used on TTT sheets: all years.
-# Only the density is set: that is all the mass answer needs. Part of the TTT-Materials pack (see README.md).
+# Density (all the mass answer needs) + a colour for the 3D view + FreeCAD's own "steel" section hatch (inherited
+# from FreeCAD's pattern card, not copied). Part of the TTT-Materials pack (see README.md).
 General:
   UUID: "1388b8ef-7990-5050-8260-dcb032aa5ca0"
   Author: "Claudette on CAD"
@@ -9,6 +10,9 @@ General:
   Name: "TTT-PLAIN-CARBON-STEEL"
   Description: "PLAIN CARBON STEEL as Too Tall Toby defines it for his practice models: density 7800 kg/m^3. Sheets: all years."
   SourceURL: "https://tootalltoby.com/materials/"
+Inherits:
+  steel:
+    UUID: "e8555d5c-c9ff-458f-9ad3-ecabd02b5327"
 Models:
   Father:
     UUID: '9cdda8b6-b606-4778-8f13-3934d8668e67'
@@ -16,3 +20,12 @@ Models:
   Density:
     UUID: '454661e5-265b-4320-8e6f-fcf6223ac3af'
     Density: "7800 kg/m^3"
+AppearanceModels:
+  BasicRendering:
+    UUID: 'f006c7e4-35b7-43d5-bbf9-c5d572309e6e'
+    AmbientColor: "(0.19, 0.20, 0.20, 1.0)"
+    DiffuseColor: "(0.55, 0.56, 0.58, 1.0)"
+    EmissiveColor: "(0.00, 0.00, 0.00, 1.0)"
+    Shininess: "0.35"
+    SpecularColor: "(0.50, 0.50, 0.50, 1.0)"
+    Transparency: "0.0"

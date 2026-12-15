@@ -4,14 +4,14 @@ Six FreeCAD material cards with the densities **Too Tall Toby** uses to check th
 [practice models](https://www.tootalltoby.com/practice). Values from TTT's materials page:
 https://tootalltoby.com/materials/ (checked 2026-12-14).
 
-| Card in FreeCAD | Name on TTT sheets | Density | Sheets |
-|---|---|---|---|
-| TTT-ABS | ABS | 1020 kg/m³ | all years |
-| TTT-PLAIN-CARBON-STEEL | PLAIN CARBON STEEL | 7800 kg/m³ | all years |
-| TTT-6061-ALUMINUM | 6061 ALUMINUM | 2700 kg/m³ | 2026 and later |
-| TTT-1060-ALUMINUM | 1060 ALUMINUM | 2700 kg/m³ | before 2026 (same density as 6061) |
-| TTT-AMERICAN-CHERRY | AMERICAN CHERRY | 570 kg/m³ | 2026 and later |
-| TTT-RED-OAK | RED OAK | 570 kg/m³ | before 2026 (same density as American Cherry) |
+| Card in FreeCAD | Name on TTT sheets | Density | Sheets | Look |
+|---|---|---|---|---|
+| TTT-ABS | ABS | 1020 kg/m³ | all years | ivory (natural ABS), plastic hatch |
+| TTT-PLAIN-CARBON-STEEL | PLAIN CARBON STEEL | 7800 kg/m³ | all years | steel grey, steel hatch |
+| TTT-6061-ALUMINUM | 6061 ALUMINUM | 2700 kg/m³ | 2026 and later | bright aluminum, aluminum hatch |
+| TTT-1060-ALUMINUM | 1060 ALUMINUM | 2700 kg/m³ | before 2026 (same density as 6061) | bright aluminum, aluminum hatch |
+| TTT-AMERICAN-CHERRY | AMERICAN CHERRY | 570 kg/m³ | 2026 and later | reddish brown, wood hatch |
+| TTT-RED-OAK | RED OAK | 570 kg/m³ | before 2026 (same density as American Cherry) | light tan, wood hatch |
 
 Why: stock FreeCAD's materials are close but not the same (FreeCAD's ABS is 1060 kg/m³, TTT uses 1020; steel 7900 vs
 7800; generic wood 700 vs 570), and TTT checks your model by mass.
@@ -43,7 +43,9 @@ Both pairs have the same density, so pick the name your sheet uses.
 
 ## Notes
 
-- Only the density is set. These cards are for mass checks, not for FEM or appearance.
+- Each card sets the density, a colour for the 3D view, and a section hatch for TechDraw. The hatch is FreeCAD's own
+  pattern (steel, aluminum, plastic, wood), referenced by the card rather than copied, so it needs a normal FreeCAD 1.x
+  install (the patterns ship with it). These cards are for mass checks and looks, not for FEM.
 - If TTT ever changes a value, his page wins: edit the `Density:` line in the card.
 - Made for FreeCAD 1.x (YAML `.FCMat`). Cards: CC0, use them however you like.
 - Not affiliated with Too Tall Toby. His practice models: https://www.tootalltoby.com/practice

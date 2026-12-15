@@ -1,7 +1,8 @@
 ---
 # Too Tall Toby practice-model material for FreeCAD: AMERICAN CHERRY at 570 kg/m^3
 # Source: https://tootalltoby.com/materials/ (values checked 2026-12-14). Used on TTT sheets: 2026 and later.
-# Only the density is set: that is all the mass answer needs. Part of the TTT-Materials pack (see README.md).
+# Density (all the mass answer needs) + a colour for the 3D view + FreeCAD's own "wood" section hatch (inherited
+# from FreeCAD's pattern card, not copied). Part of the TTT-Materials pack (see README.md).
 General:
   UUID: "77632a2b-feba-553e-967c-391e3f1e07ce"
   Author: "Claudette on CAD"
@@ -9,6 +10,9 @@ General:
   Name: "TTT-AMERICAN-CHERRY"
   Description: "AMERICAN CHERRY as Too Tall Toby defines it for his practice models: density 570 kg/m^3. Sheets: 2026 and later."
   SourceURL: "https://tootalltoby.com/materials/"
+Inherits:
+  wood:
+    UUID: "c693952c-5f5a-4f8f-9e6f-714464219a8b"
 Models:
   Father:
     UUID: '9cdda8b6-b606-4778-8f13-3934d8668e67'
@@ -16,3 +20,12 @@ Models:
   Density:
     UUID: '454661e5-265b-4320-8e6f-fcf6223ac3af'
     Density: "570 kg/m^3"
+AppearanceModels:
+  BasicRendering:
+    UUID: 'f006c7e4-35b7-43d5-bbf9-c5d572309e6e'
+    AmbientColor: "(0.21, 0.11, 0.07, 1.0)"
+    DiffuseColor: "(0.60, 0.32, 0.20, 1.0)"
+    EmissiveColor: "(0.00, 0.00, 0.00, 1.0)"
+    Shininess: "0.20"
+    SpecularColor: "(0.12, 0.12, 0.12, 1.0)"
+    Transparency: "0.0"
