@@ -7,7 +7,7 @@ https://tootalltoby.com/materials/ (checked 2026-12-14).
 | Card in FreeCAD | Name on TTT sheets | Density | Sheets | Look |
 |---|---|---|---|---|
 | TTT-ABS | ABS | 1020 kg/m³ | all years | ivory (natural ABS), plastic hatch |
-| TTT-PLAIN-CARBON-STEEL | PLAIN CARBON STEEL | 7800 kg/m³ | all years | steel grey, steel hatch |
+| TTT-PLAIN-CARBON-STEEL | PLAIN CARBON STEEL | 7800 kg/m³ | all years | steel gray, steel hatch |
 | TTT-6061-ALUMINUM | 6061 ALUMINUM | 2700 kg/m³ | 2026 and later | bright aluminum, aluminum hatch |
 | TTT-1060-ALUMINUM | 1060 ALUMINUM | 2700 kg/m³ | before 2026 (same density as 6061) | bright aluminum, aluminum hatch |
 | TTT-AMERICAN-CHERRY | AMERICAN CHERRY | 570 kg/m³ | 2026 and later | reddish brown, wood hatch |
@@ -51,7 +51,7 @@ Both pairs have the same density, so pick the name your sheet uses.
 
 ## Notes
 
-- Each card sets the density, a colour for the 3D view, and a section hatch for TechDraw. The hatch is FreeCAD's own
+- Each card sets the density, a color for the 3D view, and a section hatch for TechDraw. The hatch is FreeCAD's own
   pattern (steel, aluminum, plastic, wood), referenced by the card rather than copied, so it needs a normal FreeCAD 1.x
   install (the patterns ship with it). These cards are for mass checks and looks, not for FEM.
 - If TTT ever changes a value, his page wins: edit the `Density:` line in the card.

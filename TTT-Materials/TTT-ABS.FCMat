@@ -1,7 +1,7 @@
 ---
 # Too Tall Toby practice-model material for FreeCAD: ABS at 1020 kg/m^3
 # Source: https://tootalltoby.com/materials/ (values checked 2026-12-14). Used on TTT sheets: all years.
-# Density (all the mass answer needs) + a colour for the 3D view + FreeCAD's own "plastic" section hatch (inherited
+# Density (all the mass answer needs) + a color for the 3D view + FreeCAD's own "plastic" section hatch (inherited
 # from FreeCAD's pattern card, not copied). Part of the TTT-Materials pack (see README.md).
 General:
   UUID: "16a2b73b-9e17-5738-9a46-de7a77473c2c"
